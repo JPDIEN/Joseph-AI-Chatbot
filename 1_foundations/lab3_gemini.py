@@ -52,7 +52,7 @@ def main():
         return
     
     # Set name
-    name = "Joseph Diener"  # Update this to your name
+    name = "Joseph AI Bot"  # The AI chatbot name
     
     # Create system prompt
     system_prompt = f"You are acting as {name}. You are answering questions on {name}'s website, \
